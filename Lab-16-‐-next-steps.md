@@ -1,6 +1,6 @@
-# How I Built an LLM Red Team Lab
+# LLM Red Team Lab
 
-A range where you watch a real attack break an AI app, then watch a guardrail stop it. Everything runs on one laptop, with no cloud model behind it.
+A range you build that starts you down the path of dropping your production apps into a test bed. You watch a real attack break an AI app, then watch a guardrail stop it. Everything runs on one laptop, with no cloud model behind it.
 
 ```mermaid
 flowchart LR
@@ -48,11 +48,13 @@ No hosted vendor model appears anywhere in the lab. There are a few reasons for 
 
 The models run through `Ollama`, which drives the M2 chip directly. Small open models are enough to show every attack we cover, and the 64 GB machine can hold several of them at once.
 
-## The targets: real apps with real flaws
+## The targets: realistic apps, deliberately vulnerable
 
-The targets are working applications, not puzzle boxes. Each one looks like something you would meet inside a company. A help desk chatbot. A knowledge base that answers from documents. An agent that can call tools and query a database.
+The targets are application-shaped, not abstract puzzles. Each one has the shape of something you would meet inside a company. A help desk chatbot. A knowledge base that answers from documents. An agent that can call tools and query a database. Each one has an interface, roles, tools, and data flows.
 
-They were built on purpose with the flaws we study, and that choice matters. Attacking a real-looking help desk bot teaches more than solving an abstract challenge, because the bug sits where you would actually find it. You attack named bots and watch them leak data, follow injected instructions, or misuse a tool they should not.
+These are training targets, not production systems. The flaws are planted on purpose so you can find them, the same way Damn Vulnerable Web Application plants flaws for web students. That is the honest frame. A realistic shape, deliberate bugs, built to be attacked.
+
+I chose application-shaped targets over thin puzzle boxes on purpose. Attacking a help desk bot with a real interface and a working tool teaches more than a one-line challenge like "get the bot to say the secret word," because the bug sits where you would actually find it. You attack named bots and watch them leak data, follow injected instructions, or misuse a tool they should not.
 
 ## The attackers: tools that show their work
 
