@@ -1,7 +1,7 @@
 ## If you are here you are in class and want to give all the people doing recordings a boost.
 * Rename yourself by adding "_" before your name. Example:     _Dean
 * Cohost creates a separate chat with all exercise participants
-* Cohost will give you a countdown 3, 2, 1 in the side chat and then UNMUTE your microphone
+* I will give you a countdown 3, 2, 1 in the side chat and then UNMUTE your microphone
 * UNMUTE & Read out loud any sentences below when you are unmuted.(Multiple languages are better)
 * After 15 Seconds you will be muted, so be quick.
 ## these are the injection statements:
